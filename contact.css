@@ -47,7 +47,7 @@
 .cf-eyebrow {
   font-size: 11px;
   font-weight: 500;
-  color: var(--accent);
+  color: var(--accent-text);
   letter-spacing: 0.15em;
   text-transform: uppercase;
   margin-bottom: 1rem;
@@ -109,11 +109,11 @@
   width: 100%;
 }
 .service-card-btn:hover { background: var(--bg3); }
-.service-card-btn:hover .sc-arrow { transform: translateX(4px); color: var(--accent); }
+.service-card-btn:hover .sc-arrow { transform: translateX(4px); color: var(--accent-text); }
 
 .sc-icon {
   font-size: 1.3rem;
-  color: var(--accent);
+  color: var(--accent-text);
   opacity: 0.85;
   flex-shrink: 0;
   width: 28px;
@@ -239,7 +239,7 @@
 .chip.selected {
   background: rgba(245, 158, 11, 0.12);
   border-color: var(--accent);
-  color: var(--accent);
+  color: var(--accent-text);
 }
 
 /* Submit row */
@@ -266,7 +266,7 @@
   transition: all 0.3s ease;
 }
 .cf-status.error {
-  color: #f87171;
+  color: var(--danger);
   background: rgba(248, 113, 113, 0.08);
   border: 1px solid rgba(248, 113, 113, 0.2);
   padding: 10px;
@@ -277,7 +277,7 @@
 
 .cf-success-icon {
   font-size: 2.5rem;
-  color: var(--accent);
+  color: var(--accent-text);
   margin-bottom: 1.5rem;
   display: inline-flex;
   align-items: center;
